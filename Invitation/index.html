@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>You’re Invited – Product Launch Party</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Join us for an exciting launch night—RSVP now!">
+</head>
+<body>
+  <!-- Header / Hero -->
+  <header class="hero" role="banner" aria-label="Invitation hero">
+    <img class="hero-bg" src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=1400&auto=format&fit=crop" alt="Stage lights and audience" />
+    <div class="hero-overlay"></div>
+    <div class="hero-inner">
+      <h1 class="headline">You’re Invited</h1>
+      <p class="subhead">Product Launch Night • “Nova X”</p>
+      <p class="datetime" aria-label="Event date and time">
+        15 December 2025 · 6:30 PM IST · Mumbai
+      </p>
+
+      <div id="countdown" class="countdown" aria-live="polite" aria-atomic="true">
+        <div><span id="d">00</span><small>Days</small></div>
+        <div><span id="h">00</span><small>Hours</small></div>
+        <div><span id="m">00</span><small>Minutes</small></div>
+        <div><span id="s">00</span><small>Seconds</small></div>
+      </div>
+
+      <div class="cta-wrap">
+        <a class="btn primary" href="#rsvp">RSVP Now</a>
+        <a class="btn ghost" href="#details">Event Details</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Details -->
+  <section id="details" class="section">
+    <div class="container grid-2">
+      <div>
+        <h2>About the Event</h2>
+        <p>
+          Celebrate the unveiling of <strong>Nova X</strong> with live demos, music, and a first look at
+          what’s next. Network with creators, partners, and our product team.
+        </p>
+        <ul class="bullets">
+          <li>Welcome reception &amp; product keynote</li>
+          <li>Hands-on experience zones</li>
+          <li>Live music &amp; refreshments</li>
+        </ul>
+        <div class="chips">
+          <a class="chip" target="_blank" rel="noopener"
+             href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Nova%20X%20Launch&dates=20251215T130000Z/20251215T153000Z&details=Join%20us%20for%20the%20Nova%20X%20launch!&location=Mumbai">
+            Add to Google Calendar
+          </a>
+          <button class="chip" id="download-ics" type="button">Download .ics</button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38?q=80&w=1200&auto=format&fit=crop" alt="Modern venue interior" />
+        <div class="card-body">
+          <h3>Venue</h3>
+          <p>Galaxy Convention Center, BKC, Mumbai</p>
+          <a class="btn small" target="_blank" rel="noopener"
+             href="https://www.google.com/maps/place/Bandra+Kurla+Complex,+Mumbai">
+            Open in Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section alt">
+    <div class="container">
+      <h2>Vibe Check</h2>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1518397387277-7843e49ac090?q=80&w=1200&auto=format&fit=crop" alt="Crowd at an event" />
+        <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?q=80&w=1200&auto=format&fit=crop" alt="Stage with screens" />
+        <img src="https://images.unsplash.com/photo-1521334726092-b509a19597d2?q=80&w=1200&auto=format&fit=crop" alt="Hands on tech demo" />
+        <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?q=80&w=1200&auto=format&fit=crop" alt="Afterparty lighting" />
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section id="rsvp" class="section">
+    <div class="container narrow">
+      <h2>RSVP</h2>
+      <form id="rsvpForm" class="form" novalidate>
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" placeholder="e.g., Priya Sharma" required />
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label for="guests">Guests</label>
+          <select id="guests" name="guests" required>
+            <option value="">Select…</option>
+            <option>0</option><option>1</option><option>2</option><option>3</option>
+          </select>
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label>Attendance</label>
+          <div class="radios">
+            <label><input type="radio" name="attend" value="In person" required /> In person</label>
+            <label><input type="radio" name="attend" value="Virtual" /> Virtual</label>
+          </div>
+          <small class="error"></small>
+        </div>
+        <button class="btn primary" type="submit">Confirm RSVP</button>
+        <p id="rsvpSuccess" class="success" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 Nova Labs • Need help? <a href="mailto:events@novalabs.example">events@novalabs.example</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
